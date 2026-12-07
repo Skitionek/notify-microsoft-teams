@@ -39,9 +39,9 @@
     "ms-teams-webhook": "^2.2.2"
   },
   "devDependencies": {
-    "@babel/cli": "^8.1.0",
-    "@babel/core": "^8.1.3",
-    "@babel/preset-env": "^8.0.7",
+    "@babel/cli": "^8.1.5",
+    "@babel/core": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
     "@eslint/js": "^10.0.1",
     "@semantic-release/changelog": "^7.0.0",
     "@semantic-release/git": "^11.0.1",
