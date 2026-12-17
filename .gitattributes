@@ -1,0 +1,6 @@
+# Exclude everything from `git archive` exports except what is needed at runtime.
+* export-ignore
+/action.yml -export-ignore
+/README.md -export-ignore
+/dist -export-ignore
+/dist/** -export-ignore
